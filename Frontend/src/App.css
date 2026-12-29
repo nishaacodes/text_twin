@@ -1,0 +1,431 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #242424;
+  background: #faf9f6;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.navbar {
+  height: 76px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eeeae4;
+}
+
+.brand {
+  font-family: "Manrope", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brand span {
+  color: #9674d8;
+}
+
+.nav-label {
+  color: #888;
+  font-size: 13px;
+}
+
+.page {
+  padding-bottom: 80px;
+}
+
+.hero {
+  max-width: 780px;
+  margin: 70px auto 55px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #9674d8;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(42px, 6vw, 65px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin: 18px 0;
+}
+
+.subtitle {
+  color: #777;
+  max-width: 520px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.upload-section,
+.file-section {
+  max-width: 850px;
+  margin: 0 auto 30px;
+  padding: 32px;
+  background: white;
+  border: 1px solid #eeeae4;
+  border-radius: 20px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.step-number {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: #f0eafa;
+  color: #815dc5;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.section-heading h2 {
+  margin: 0 0 5px;
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+}
+
+.section-heading p {
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  padding: 5px;
+  background: #f5f3f0;
+  border-radius: 12px;
+  width: fit-content;
+  margin-bottom: 24px;
+}
+
+.tab {
+  border: 0;
+  padding: 10px 25px;
+  border-radius: 9px;
+  background: transparent;
+  color: #777;
+  font-weight: 600;
+}
+
+.tab.active {
+  background: white;
+  color: #7856b9;
+  box-shadow: 0 2px 8px #0000000d;
+}
+
+.instructions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.instruction-card {
+  min-height: 250px;
+  padding: 20px;
+  background: #fbfaf8;
+  border: 1px solid #f0ede8;
+  border-radius: 15px;
+}
+
+.instruction-copy {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 65px;
+}
+
+.number {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eae2f7;
+  color: #7856b9;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.instruction-copy p {
+  margin: 2px 0 14px;
+  line-height: 1.5;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.phone {
+  width: 130px;
+  height: 155px;
+  overflow: hidden;
+  border: 4px solid #303030;
+  border-radius: 16px;
+  background: white;
+  font-size: 9px;
+}
+
+.phone-top,
+.phone-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 8px;
+  background: #f2f2f2;
+}
+
+.phone-header {
+  padding: 9px 8px;
+  background: #e9f1eb;
+}
+
+.phone-screen {
+  padding: 8px;
+}
+
+.fake-chat {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.fake-chat span {
+  float: right;
+  color: #999;
+  font-weight: 400;
+}
+
+.fake-message {
+  background: #eee;
+  padding: 6px;
+  border-radius: 7px;
+  margin: 5px 0;
+}
+
+.fake-message.outgoing {
+  background: #d8f5d0;
+  margin-left: 18px;
+}
+
+.menu-item {
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.highlighted,
+.highlight {
+  color: #7856b9;
+  font-weight: 700;
+  background: #eee5fa;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.highlight {
+  margin-top: 8px;
+  font-size: 9px;
+  text-align: center;
+}
+
+.dialog {
+  padding: 10px;
+  margin-top: 10px;
+  box-shadow: 0 2px 8px #0002;
+  border-radius: 8px;
+}
+
+.dialog p {
+  padding: 6px;
+  margin: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.illustration-caption {
+  color: #999;
+  font-size: 10px;
+}
+
+.iphone-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.iphone-screen {
+  width: 130px;
+  min-height: 145px;
+  padding: 18px 10px 10px;
+  border: 4px solid #333;
+  border-radius: 18px;
+  background: #f5f5f7;
+  text-align: center;
+  font-size: 10px;
+}
+
+.iphone-notch {
+  width: 40px;
+  height: 7px;
+  border-radius: 10px;
+  background: #333;
+  margin: -12px auto 14px;
+}
+
+.iphone-step {
+  display: block;
+  color: #9674d8;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.iphone-screen p {
+  color: #777;
+  line-height: 1.5;
+}
+
+.notice {
+  margin-top: 20px;
+  padding: 15px 17px;
+  border-radius: 12px;
+  background: #f5f0fb;
+  color: #5d4a78;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.file-picker {
+  width: 100%;
+  min-height: 170px;
+  border: 2px dashed #d7c9ec;
+  border-radius: 15px;
+  background: #fcfaff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #7657a9;
+}
+
+.file-picker:hover {
+  background: #f6f0ff;
+}
+
+.file-picker span:last-child {
+  font-size: 12px;
+  color: #999;
+}
+
+.upload-icon {
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.selected-file {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  margin-top: 15px;
+  border: 1px solid #e8e2ef;
+  border-radius: 12px;
+}
+
+.selected-file p {
+  margin: 4px 0 0;
+  color: #999;
+  font-size: 12px;
+}
+
+.remove-file {
+  margin-left: auto;
+  border: 0;
+  background: none;
+  color: #a45b5b;
+}
+
+.error {
+  color: #bd4141;
+  font-size: 13px;
+}
+
+.continue-button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px;
+  border: 0;
+  border-radius: 11px;
+  background: #8060b9;
+  color: white;
+  font-weight: 700;
+}
+
+.continue-button:hover {
+  background: #6d4ca8;
+}
+
+.privacy-note {
+  color: #999;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 16px auto 0;
+  max-width: 500px;
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .hero {
+    margin: 45px auto;
+  }
+
+  .upload-section,
+  .file-section {
+    margin: 0 12px 18px;
+    padding: 22px 17px;
+  }
+
+  .instructions {
+    grid-template-columns: 1fr;
+  }
+
+  .instruction-card {
+    min-height: 220px;
+  }
+}
