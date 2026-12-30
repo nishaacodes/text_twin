@@ -104,15 +104,42 @@ function App() {
     setSelectedFile(file);
   }
 
-  function handleContinue() {
-    if (!selectedFile) {
-      setError("Please select your WhatsApp .txt file first.");
-      return;
+  
+async function handleContinue() {
+  if (!selectedFile) {
+    setError("Please select your WhatsApp .txt file first.");
+    return;
+  }
+
+  setError("");
+
+  const formData = new FormData();
+  formData.append("file", selectedFile);
+
+  try {
+    const response = await fetch(
+      "http://127.0.0.1:8000/upload-chat",
+      {
+        method: "POST",
+        body: formData
+      }
+    );
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.detail || "Upload failed");
     }
 
-    // We'll connect this to our FastAPI upload endpoint next.
-    alert(`Selected: ${selectedFile.name}`);
+    alert(
+      `${data.message}\nFile: ${data.filename}\nSize: ${data.file_size_bytes} bytes`
+    );
+
+  } catch (error) {
+    setError(error.message || "Could not connect to the backend.");
   }
+}
+
 
   return (
     <main className="page">
